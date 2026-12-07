@@ -1,0 +1,163 @@
+.padre_prestamo {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-bottom: 24px;
+  box-sizing: border-box;
+}
+
+.container_prestamo {
+  width: 100%;
+  flex: 1;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  min-width: 0;
+  position: relative;
+}
+
+/* Título h1 separado encima de la tabla */
+.container_prestamo h1 {
+  max-width: 1000px;
+  width: 95%;
+  display: block;
+  margin: 24px auto 12px auto;
+  padding-left: 4px;
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(90deg, #34d399, #2dd4bf);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-size: 100%;
+  box-sizing: border-box;
+}
+
+/* Contenedor de la tabla */
+.table_prestamo {
+  width: 95%;
+  max-width: 1000px;
+  margin: 0 auto 24px auto;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow: auto;
+  border-radius: 12px;
+  position: relative;
+  max-height: 600px;
+}
+.table_prestamo::-webkit-scrollbar{
+  display: none;
+}
+
+
+/* Estilo base de la tabla en tema oscuro */
+.table_prestamo table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  background-color: #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  border: 1px solid #334155;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+/* Encabezado */
+.table_prestamo thead {
+  background-color: #0f172a;
+  border-bottom: 1px solid #334155;
+}
+
+.table_prestamo th {
+  padding: 13px 16px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: capitalize;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+/* Filas y celdas */
+.table_prestamo tbody tr {
+  border-bottom: 1px solid #334155;
+  transition: background-color 0.15s ease;
+}
+
+.table_prestamo tbody tr:last-child {
+  border-bottom: none;
+}
+
+.table_prestamo tbody tr:hover {
+  background-color: #263348;
+}
+
+.table_prestamo td {
+  padding: 12px 16px;
+  color: #f1f5f9;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN - PRESTAMOS
+   ========================================================================== */
+
+/* Tablets (hasta 768px) */
+@media (max-width: 768px) {
+  .container_prestamo {
+    padding: 14px 12px;
+  }
+
+  .container_prestamo h1 {
+    width: 100%;
+    margin: 16px auto 10px auto;
+    font-size: 1.2rem;
+  }
+
+  .table_prestamo {
+    width: 100%;
+    top: 30px;
+  }
+
+  .table_prestamo table {
+    min-width: 560px;
+    font-size: 0.85rem;
+  }
+
+  .table_prestamo th,
+  .table_prestamo td {
+    padding: 10px 12px;
+  }
+}
+
+/* Teléfonos móviles (hasta 480px) */
+@media (max-width: 480px) {
+  .container_prestamo {
+    padding: 10px 8px;
+  }
+
+  .container_prestamo h1 {
+    font-size: 1.05rem;
+    margin: 12px auto 8px auto;
+  }
+
+  .table_prestamo table {
+    min-width: 500px;
+    font-size: 0.8rem;
+  }
+
+  .table_prestamo th {
+    padding: 9px 10px;
+    font-size: 0.72rem;
+  }
+
+  .table_prestamo td {
+    padding: 9px 10px;
+  }
+}

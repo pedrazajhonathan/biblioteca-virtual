@@ -1,0 +1,403 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  overflow-x: hidden;
+}
+
+.interfaz {
+  width: 100%;
+  min-height: 100vh; /* Cambiado de 100vh a min-height para permitir scroll en móvil */
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  min-height: 88vh;
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+/* Contenedor vertical compacto en modo oscuro */
+.son_one {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  max-width: 400px;
+  height: fit-content; /* Evita que se desborde con el 135% anterior */
+  margin: 12px 0;
+  background-color: #1e293b;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  border: 1px solid #334155;
+  padding: 10px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Formularios compactos */
+.form_libro,
+.form_prestamo {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form_libro {
+  border-bottom: 1px solid #334155;
+}
+
+.form_libro h1,
+.form_prestamo h1 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #f8fafc;
+  margin: 0 0 2px 0;
+  text-transform: capitalize;
+}
+
+.entrada {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.entrada input {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  color: #f1f5f9;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  outline: none;
+  color-scheme: dark;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  box-sizing: border-box;
+}
+
+.entrada input:focus {
+  background-color: #0f172a;
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.2);
+}
+
+/* Label flotante */
+.entrada input[type="text"] + label {
+  position: absolute;
+  left: 10px;
+  top: 9px;
+  padding: 0 4px;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  pointer-events: none;
+  transition: all 0.18s ease;
+  text-transform: capitalize;
+}
+
+.entrada input[type="text"]:focus + label,
+.entrada input[type="text"]:not(:placeholder-shown) + label {
+  top: -7px;
+  left: 9px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #818cf8;
+  background-color: #1e293b;
+  border-radius: 3px;
+}
+
+.hola {
+  display: flex;
+  box-sizing: border-box;
+  gap: 8px;
+}
+
+.hijo1 {
+  width: 100%; /* Aprovecha todo el ancho ya que ahora hay un solo campo aquí */
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.hijo1 label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  text-transform: capitalize;
+}
+
+.hijo1 input {
+  width: 100%;
+  height: 34px;
+  padding: 0px 8px;
+  font-size: 0.85rem;
+  color: #f1f5f9;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  outline: none;
+  color-scheme: dark;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  box-sizing: border-box;
+}
+
+.entrada p {
+  margin: 2px 0 0 2px;
+  font-size: 0.7rem;
+  line-height: 1.1;
+  color: #f87171;
+  min-height: 12px;
+}
+
+.form_libro button,
+.form_prestamo button {
+  margin-top: 4px;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #6366f1;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: capitalize;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.form_libro button:hover,
+.form_prestamo button:hover {
+  background-color: #4f46e5;
+}
+
+.form_libro button:active,
+.form_prestamo button:active {
+  transform: scale(0.98);
+}
+
+/*--------------------------------  estilos del son_two -----------------------*/
+
+.son_two {
+  width: 65%;
+  padding: 12px 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+}
+
+.tabla_one,
+.tabla_two {
+  width: 50%;
+  max-width: 900px;
+  max-height: 82vh;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-y: auto;
+  overflow-x: auto; /* Scroll horizontal si la tabla es muy ancha en móvil */
+}
+
+
+.tabla_two::-webkit-scrollbar{
+  display: none;
+}
+.tabla_one::-webkit-scrollbar{
+  display: none;
+}
+.tabla_one h1 {
+  background: linear-gradient(90deg, #818cf8, #38bdf8);
+}
+
+.tabla_two h1 {
+  background: linear-gradient(90deg, #34d399, #2dd4bf);
+}
+
+.tabla_one h1,
+.tabla_two h1 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0 0 12px 4px;
+  text-transform: capitalize;
+  display: inline-block;
+  background-size: 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.tabla_one table,
+.tabla_two table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  border: 1px solid #334155;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.tabla_one thead,
+.tabla_two thead {
+  background-color: #0f172a;
+  border-bottom: 1px solid #334155;
+}
+
+.tabla_one th,
+.tabla_two th {
+  padding: 13px 16px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.tabla_one tbody tr,
+.tabla_two tbody tr {
+  border-bottom: 1px solid #334155;
+  transition: background-color 0.15s ease;
+}
+
+.tabla_one tbody tr:last-child,
+.tabla_two tbody tr:last-child {
+  border-bottom: none;
+}
+
+.tabla_one tbody tr:hover,
+.tabla_two tbody tr:hover {
+  background-color: #263348;
+}
+
+.tabla_one td,
+.tabla_two td {
+  padding: 12px 16px;
+  color: #f1f5f9;
+}
+
+.disponible {
+  background-color: rgba(22, 163, 74, 0.25);
+  color: #4ade80 !important;
+  font-weight: 600;
+}
+
+.agotado {
+  background-color: rgba(220, 38, 38, 0.25);
+  color: #f87171 !important;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+
+/* Laptops pequeñas y Tablets horizontales (hasta 1150px) */
+@media (max-width: 1150px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Los formularios pasan arriba y se ponen lado a lado */
+  .son_one {
+    width: 100%;
+    max-width: 900px;
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .form_libro,
+  .form_prestamo {
+    width: 50%;
+  }
+
+  .form_libro {
+    border-bottom: none;
+    border-right: 1px solid #334155;
+  }
+
+  /* Las tablas ocupan todo el ancho disponible abajo */
+  .son_two {
+    width: 100%;
+    max-width: 900px;
+  }
+}
+
+/* Tablets verticales (hasta 768px) */
+@media (max-width: 768px) {
+  /* Los formularios vuelven a apilarse verticalmente */
+  .son_one {
+    flex-direction: column;
+  }
+
+  .form_libro,
+  .form_prestamo {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .form_libro {
+    border-right: none;
+    border-bottom: 1px solid #334155;
+  }
+
+  /* Las tablas se apilan una debajo de la otra */
+  .son_two {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .tabla_one,
+  .tabla_two {
+    width: 100%;
+    max-height: 450px;
+  }
+}
+
+/* Teléfonos móviles (hasta 480px) */
+@media (max-width: 480px) {
+  .container {
+    padding: 10px;
+    gap: 15px;
+  }
+
+  .son_one {
+    padding: 6px;
+  }
+
+  .form_libro,
+  .form_prestamo {
+    padding: 14px 12px;
+  }
+
+  .tabla_one h1,
+  .tabla_two h1 {
+    font-size: 1.15rem;
+  }
+
+  .tabla_one th,
+  .tabla_two th,
+  .tabla_one td,
+  .tabla_two td {
+    padding: 10px 10px;
+    font-size: 0.8rem;
+  }
+
+  /* Evita que iOS haga zoom automático al tocar inputs menores a 16px */
+  .entrada input,
+  .hijo1 input {
+    font-size: 16px;
+  }
+}
