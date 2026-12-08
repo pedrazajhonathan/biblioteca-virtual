@@ -4,9 +4,7 @@ import { useContext } from "react"
 import { Contextprovider } from "../context/contextProvider"
 
 export const My_books = () => {
-
   const {books,eliminar, dispatch} = useContext(Contextprovider)
-
   return (
     <div className='padre_libro'>
         <Nav></Nav>
