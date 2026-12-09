@@ -173,10 +173,12 @@ export const Context = ({children}) => {
     // funcion de agregar libros 
     const add_book = () => {
         if(titulo && autor && categoria && lanzamiento){
+            
             setti_error("")
             setautor_error("")
             setcate_error("")
             setlanza_error("")
+
             dispatch({
                 type:"add_book",
                 id: crypto.randomUUID().slice(0 , 6),
@@ -185,10 +187,12 @@ export const Context = ({children}) => {
                 categoria: categoria,
                 lanzamiento: lanzamiento,
             })
+
             setautor("")
             setcategoria("")
             setlanzamiento("")
             settitulo("")
+
         }else{
             validacion_book()
         }
